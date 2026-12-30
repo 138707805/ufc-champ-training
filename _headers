@@ -24,5 +24,11 @@
 /data.js
   Cache-Control: no-cache
 
+/plan.js
+  Cache-Control: no-cache
+
+/moves.js
+  Cache-Control: no-cache
+
 /icons/*
   Cache-Control: public, max-age=604800

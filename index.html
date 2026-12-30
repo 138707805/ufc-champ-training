@@ -3,25 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>UFC 챔피언 훈련 프로그램</title>
-  <meta name="description" content="현역 UFC 챔피언 11명의 훈련법을 일반인도 따라 할 수 있게 정리한 설치형 훈련 앱. 오프라인에서도 열립니다.">
+  <title>챔프훈련</title>
+  <meta name="claude:search" content="챔프훈련은 UFC 챔피언 11명의 공개된 훈련을 일반인 수준으로 줄여 4주 계획으로 만들어 주는 비공식 운동 앱이에요. 오늘 할 운동을 체크하고, 라운드 타이머를 쓰고, 힘든 정도와 메모를 기록해요. 검은 바탕의 휴대폰 화면이고, MMA 훈련 일지나 복싱 타이머처럼 쓸 수 있어요.">
+  <meta name="description" content="UFC 챔피언 11명의 훈련을 내 수준에 맞춘 4주 계획으로 따라 하는 비공식 훈련 앱. 오프라인에서도 열려요.">
   <meta name="theme-color" content="#0b1017">
-  <meta name="color-scheme" content="dark">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="챔프훈련">
-  <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="icon" type="image/png" href="/icons/icon-192.png">
-  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div id="app"></div>
-  <noscript>
-    <p style="padding:24px;color:#f2f5f9;font-family:sans-serif">이 앱을 열려면 자바스크립트를 켜야 합니다.</p>
-  </noscript>
-  <script src="/data.js"></script>
-  <script src="/app.js"></script>
+  <div id="timer"></div>
+  <nav id="nav" aria-label="화면 이동"></nav>
+  <noscript><p style="padding:24px">이 앱을 열려면 자바스크립트를 켜야 해요.</p></noscript>
+  <script src="data.js"></script>
+  <script src="plan.js"></script>
+  <script src="moves.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

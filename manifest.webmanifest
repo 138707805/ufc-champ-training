@@ -1,7 +1,7 @@
 {
-  "name": "UFC 챔피언 훈련 프로그램",
+  "name": "챔프훈련",
   "short_name": "챔프훈련",
-  "description": "현역 UFC 챔피언 11명의 훈련법을 일반인도 따라 할 수 있게 정리한 설치형 훈련 앱",
+  "description": "UFC 챔피언 11명의 훈련을 내 수준에 맞춘 4주 계획으로 따라 하는 비공식 훈련 앱",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "/",
